@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="arena" content="local">
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>DUSKBOUND — Shadow Duels</title>
+    <meta name="theme-color" content="#100e0f" />
+    <link rel="icon" href="./crest.svg" />
+    <meta
+      name="description"
+      content="A silhouette fighting game with adaptive opponents, daily trials and online duels."
+    />
+    <script type="module" crossorigin src="./assets/index-BzZ7AcuE.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-gCV0a-4A.css">
+  </head>
+  <body>
+    <div id="scene"></div>
+    <canvas id="ash" aria-hidden="true"></canvas>
+    <main id="ui"></main>
+    <section id="battle" hidden>
+      <div id="box">
+        <canvas id="stage" aria-label="Duskbound fight"></canvas>
+        <button
+          class="pause"
+          data-act="pause"
+          aria-label="Pause or open match options"
+        >
+          <i></i><i></i>
+        </button>
+      </div>
+      <div id="pads">
+        <div class="dpad">
+          <button data-bit="4">↑</button><button data-bit="1">←</button
+          ><button data-bit="2">→</button><button data-bit="8">↓</button>
+        </div>
+        <div class="attacks">
+          <button data-bit="128">Dash</button><button data-bit="256">Art</button
+          ><button data-bit="64">Guard</button
+          ><button data-bit="32">Kick</button
+          ><button data-bit="16">Strike</button>
+        </div>
+      </div>
+      <div id="cheat"></div>
+    </section>
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
