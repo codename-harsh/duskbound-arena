@@ -21,3 +21,6 @@ are in dist/cinzel-license.txt and dist/barlow-license.txt and in the offline HT
 
 Server and development dependencies retain their own licenses. The ws package is
 distributed under the MIT license. Its license is included in the installed package.
+
+Three.js is copyright 2010-2025 three.js authors. Its MIT license is included
+in dist/three-license.txt and in the offline HTML.
