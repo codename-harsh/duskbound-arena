@@ -31,7 +31,9 @@ If the last hit misses, try tapping once per impact. Holding the button also wor
 
 Open [Duskbound](https://codename-harsh.github.io/duskbound-arena/) on both devices and choose **Online arena**. Pick a nickname, fighter and weapon. One of you selects **Create private room**. Send the six-character code to your friend, who enters it under **Room code** and selects **Join**. You can request a rematch after the fight. Opening the pause menu leaves the other player free to keep fighting.
 
-Playing solo? **Find match** pairs you with the next person in the queue. If nobody else is waiting, try a Daily trial while you arrange a match with a friend.
+![North and South playing an online private match at Winter Shrine](media/online.jpg)
+
+**Find match** pairs you with the next person in the queue. If nobody else is waiting, you can cancel the search and try a Daily trial while you arrange a match with a friend.
 
 ### How the global leaderboard works
 
@@ -186,6 +188,7 @@ No sampled interval exceeded 25 ms. The sample starts after warm-up, so it leave
 | Animation | 110 weapon sequences played through in the Footwork viewer |
 | Browser | Six viewport sizes from 360 × 800 through 1920 × 1080, including landscape touch, plus simulated gamepad input |
 | Local server | Two clients agreed on results. Room codes, matchmaking, rematches, disconnects and daily replay checks worked in local tests. |
+| Live arena | Two separate browser profiles joined the same private room from the public game link. A third opened both global boards. The server rejected an incomplete replay. We tested successful score writes in an isolated database to keep the public rankings clean. |
 | Public site | Desktop and mobile navigation, game metadata, the fighter guide, charts and a direct link to the scythe finisher |
 
 ## About this repository
