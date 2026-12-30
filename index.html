@@ -6,20 +6,53 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <title>DUSKBOUND — Shadow Duels</title>
+    <title>Duskbound | Free 3D Shadow Fighting Game for Browser</title>
     <meta name="theme-color" content="#100e0f" />
     <link rel="icon" href="./crest.svg" />
     <meta
       name="description"
-      content="A silhouette fighting game with adaptive opponents, daily trials and local versus."
+      content="Play Duskbound in your browser. Choose from eight shadow fighters, master katana and scythe combos, face an adaptive rival or play local two-player duels."
     />
-    <script type="module" crossorigin src="./assets/index-Bzu9mBNe.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ZMwu1GTg.css">
+    <link rel="canonical" href="https://codename-harsh.github.io/duskbound-arena/" />
+    <meta name="author" content="Harshvardhan Singh" />
+    <meta name="robots" content="max-image-preview:large" />
+    <meta property="og:title" content="Duskbound · 3D Shadow Duels" />
+    <meta property="og:description" content="Pick a weapon, learn its timing and face a rival who remembers your habits. Play free in the browser." />
+    <meta property="og:url" content="https://codename-harsh.github.io/duskbound-arena/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://codename-harsh.github.io/duskbound-arena/media/winter.jpg" />
+    <meta property="og:image:alt" content="Vesper and Onyx fighting with a scythe and a war hammer at Winter Shrine" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context":"https://schema.org",
+        "@type":"VideoGame",
+        "name":"Duskbound",
+        "url":"https://codename-harsh.github.io/duskbound-arena/",
+        "description":"A 3D shadow fighting game with adaptive duels, daily challenges and local two-player battles.",
+        "genre":"Fighting",
+        "gamePlatform":"Web browser",
+        "inLanguage":"en",
+        "isAccessibleForFree":true,
+        "playMode":["https://schema.org/SinglePlayer","https://schema.org/MultiPlayer"],
+        "author":{"@type":"Person","name":"Harshvardhan Singh","url":"https://github.com/codename-harsh"},
+        "image":"https://codename-harsh.github.io/duskbound-arena/media/winter.jpg"
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-D2V7FbDi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-xkBu15kz.css">
   </head>
   <body>
     <div id="scene"></div>
     <canvas id="ash" aria-hidden="true"></canvas>
-    <main id="ui"></main>
+    <main id="ui">
+      <section class="hero">
+        <h1>Duskbound</h1>
+        <p>Play a free 3D shadow fighting game in your browser. Practice weapon combos, challenge an adaptive rival or play a two-player duel on one keyboard.</p>
+        <a class="playGuide" href="./guide.html">Fighters, controls and combo guide</a>
+        <noscript><p>Enable JavaScript to start the game.</p></noscript>
+      </section>
+    </main>
     <section id="battle" hidden>
       <div id="box">
         <canvas id="stage" aria-label="Duskbound fight"></canvas>

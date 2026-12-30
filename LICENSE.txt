@@ -1,10 +1,9 @@
 DUSKBOUND
 Copyright 2026 Harshvardhan Singh. All rights reserved.
 
-The game uses original fighter designs, game logic and animation. The
-illustrated backgrounds and portraits were created using built-in image generation.
-The original prompts are included in ART.md. No public source redistribution
-license is granted for the original game code.
+This release includes the game, fighter designs, animation, portraits and
+arena scenery. No public source redistribution license is granted for the
+original game code.
 
 The sound effects in src/foley are from Kenney's Impact Sounds and RPG Audio.
 They remain CC0 1.0. Duskbound layers and pitches these effects at runtime.
@@ -17,10 +16,10 @@ https://github.com/benjosua/nimbic/blob/8354f494e17f3ad1e7333f99d725a2980f15126c
 Cinzel is copyright 2020 The Cinzel Project Authors.
 Barlow Condensed is copyright 2017 The Barlow Project Authors.
 Both fonts are included under the SIL Open Font License 1.1. Full font licenses
-are in dist/cinzel-license.txt and dist/barlow-license.txt and in the offline HTML.
+are in cinzel-license.txt and barlow-license.txt and in the offline HTML.
 
 Server and development dependencies retain their own licenses. The ws package is
 distributed under the MIT license. Its license is included in the installed package.
 
 Three.js is copyright 2010-2025 three.js authors. Its MIT license is included
-in dist/three-license.txt and in the offline HTML.
+in three-license.txt and in the offline HTML.

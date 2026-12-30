@@ -1,0 +1,100 @@
+fighter,weapon,base_reach,delay_ticks,outcome
+Ren,Moonblade,208,0,evaded
+Ren,Moonblade,208,1,evaded
+Ren,Moonblade,208,2,evaded
+Ren,Moonblade,208,3,hit
+Ren,Moonblade,208,4,hit
+Ren,Moonblade,208,5,hit
+Ren,Moonblade,208,6,hit
+Ren,Moonblade,208,7,hit
+Ren,Moonblade,208,8,hit
+Aya,Twin knives,159,0,evaded
+Aya,Twin knives,159,1,evaded
+Aya,Twin knives,159,2,hit
+Aya,Twin knives,159,3,hit
+Aya,Twin knives,159,4,hit
+Aya,Twin knives,159,5,hit
+Aya,Twin knives,159,6,hit
+Aya,Twin knives,159,7,hit
+Aya,Twin knives,159,8,hit
+Goro,Iron fists,154,0,evaded
+Goro,Iron fists,154,1,evaded
+Goro,Iron fists,154,2,evaded
+Goro,Iron fists,154,3,evaded
+Goro,Iron fists,154,4,hit
+Goro,Iron fists,154,5,hit
+Goro,Iron fists,154,6,hit
+Goro,Iron fists,154,7,hit
+Goro,Iron fists,154,8,hit
+Iori,Reed staff,244,0,evaded
+Iori,Reed staff,244,1,evaded
+Iori,Reed staff,244,2,evaded
+Iori,Reed staff,244,3,evaded
+Iori,Reed staff,244,4,hit
+Iori,Reed staff,244,5,hit
+Iori,Reed staff,244,6,hit
+Iori,Reed staff,244,7,hit
+Iori,Reed staff,244,8,hit
+Vesper,Eclipse scythe,238,0,evaded
+Vesper,Eclipse scythe,238,1,evaded
+Vesper,Eclipse scythe,238,2,evaded
+Vesper,Eclipse scythe,238,3,evaded
+Vesper,Eclipse scythe,238,4,evaded
+Vesper,Eclipse scythe,238,5,hit
+Vesper,Eclipse scythe,238,6,hit
+Vesper,Eclipse scythe,238,7,hit
+Vesper,Eclipse scythe,238,8,hit
+Kaida,Twin swords,186,0,evaded
+Kaida,Twin swords,186,1,evaded
+Kaida,Twin swords,186,2,hit
+Kaida,Twin swords,186,3,hit
+Kaida,Twin swords,186,4,hit
+Kaida,Twin swords,186,5,hit
+Kaida,Twin swords,186,6,hit
+Kaida,Twin swords,186,7,hit
+Kaida,Twin swords,186,8,hit
+Ryo,Dusk katana,216,0,evaded
+Ryo,Dusk katana,216,1,evaded
+Ryo,Dusk katana,216,2,hit
+Ryo,Dusk katana,216,3,hit
+Ryo,Dusk katana,216,4,hit
+Ryo,Dusk katana,216,5,hit
+Ryo,Dusk katana,216,6,hit
+Ryo,Dusk katana,216,7,hit
+Ryo,Dusk katana,216,8,hit
+Onyx,War hammer,195,0,evaded
+Onyx,War hammer,195,1,evaded
+Onyx,War hammer,195,2,evaded
+Onyx,War hammer,195,3,evaded
+Onyx,War hammer,195,4,evaded
+Onyx,War hammer,195,5,evaded
+Onyx,War hammer,195,6,hit
+Onyx,War hammer,195,7,hit
+Onyx,War hammer,195,8,hit
+Ren,Dawn spear,242,0,evaded
+Ren,Dawn spear,242,1,evaded
+Ren,Dawn spear,242,2,evaded
+Ren,Dawn spear,242,3,evaded
+Ren,Dawn spear,242,4,hit
+Ren,Dawn spear,242,5,hit
+Ren,Dawn spear,242,6,hit
+Ren,Dawn spear,242,7,hit
+Ren,Dawn spear,242,8,hit
+Ren,Rift axe,188,0,evaded
+Ren,Rift axe,188,1,evaded
+Ren,Rift axe,188,2,evaded
+Ren,Rift axe,188,3,evaded
+Ren,Rift axe,188,4,evaded
+Ren,Rift axe,188,5,hit
+Ren,Rift axe,188,6,hit
+Ren,Rift axe,188,7,hit
+Ren,Rift axe,188,8,hit
+Ren,Gauntlets,152,0,evaded
+Ren,Gauntlets,152,1,hit
+Ren,Gauntlets,152,2,hit
+Ren,Gauntlets,152,3,hit
+Ren,Gauntlets,152,4,hit
+Ren,Gauntlets,152,5,hit
+Ren,Gauntlets,152,6,hit
+Ren,Gauntlets,152,7,hit
+Ren,Gauntlets,152,8,hit
