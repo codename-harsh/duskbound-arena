@@ -31,7 +31,17 @@ If the last hit misses, try tapping once per impact. Holding the button also wor
 
 Open [Duskbound](https://codename-harsh.github.io/duskbound-arena/) on both devices and choose **Online arena**. Pick a nickname, fighter and weapon. One of you selects **Create private room**. Send the six-character code to your friend, who enters it under **Room code** and selects **Join**. You can request a rematch after the fight. Opening the pause menu leaves the other player free to keep fighting.
 
-![North and South playing an online private match at Winter Shrine](media/online.jpg)
+![Two players facing off in a local test of a private room](media/online.jpg)
+
+*This screenshot uses a local test server. The ping in the corner reflects that setup. Your network route and the room location determine the live figure.*
+
+### Voice chat and input delay
+
+Press **V** or tap **Mic off** during a private fight. Both players must opt in. **Voice live** means the connection is ready. Tap again to turn off your mic and leave voice chat. The game releases the microphone at the end of the match. Voice starts off again for a rematch.
+
+Audio travels directly between browsers over WebRTC. The game server passes connection details between the two players and never receives an audio stream. Direct calls can reveal your network address to your opponent. Share the room code with a friend you trust. If a network blocks direct connections, voice may fail while the match keeps running.
+
+Each new private room runs separately from the public queue. Cloudflare chooses a location when the host opens the room. The game sends changes between snapshots, with a full update roughly every second. Your device previews movement immediately and reconciles it with the server as updates arrive. The server still decides hits, damage and wins. The number beside your player label is the measured round trip to the match server.
 
 **Find match** pairs you with the next person in the queue. If nobody else is waiting, you can cancel the search and try a Daily trial while you arrange a match with a friend.
 
@@ -42,6 +52,12 @@ Finish a **Daily trial** while connected and look for **Verified** on the result
 Use a public nickname. Scores belong to a randomly assigned browser profile ID. If you clear site data or switch browsers, the old score can still appear, but the game will treat you as a new player. Rival memory stays on your device.
 
 GitHub Pages serves the game. A Cloudflare Worker connects both players to one match simulation over WebSockets. A SQLite-backed Durable Object stores the verified scores. The free service has [usage limits](https://developers.cloudflare.com/durable-objects/platform/pricing/). If the arena is unavailable, solo play and same-keyboard duels still work.
+
+### Reading a fight in silhouette
+
+Look at the fighters from a distance. Ren's helmet sweeps back in three layers. Vesper has a violet seam along the folded hood, while Onyx carries a pair of tall horns. Each of those forms turns with the head. The bright line at the eye helps you see a change of direction. Cloth and hair trail the motion of a step. The darkest parts of the armour stay solid, with a fine screen tone across the lit surfaces.
+
+![Vesper and Onyx in a practice bout at Winter Shrine](media/ink.jpg)
 
 ## How the fight changed
 
