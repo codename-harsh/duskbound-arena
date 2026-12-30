@@ -41,7 +41,11 @@ Press **V** or tap **Mic off** during a private fight. Both players must opt in.
 
 Audio travels directly between browsers over WebRTC. The game server passes connection details between the two players and never receives an audio stream. Direct calls can reveal your network address to your opponent. Share the room code with a friend you trust. If a network blocks direct connections, voice may fail while the match keeps running.
 
-Each new private room runs separately from the public queue. Cloudflare chooses a location when the host opens the room. The game sends changes between snapshots, with a full update roughly every second. Your device previews movement immediately and reconciles it with the server as updates arrive. The server still decides hits, damage and wins. The number beside your player label is the measured round trip to the match server.
+**Direct play** is on by default in private rooms. Use it with a friend you trust because the connection can reveal your IP address to your opponent. Either player can turn it off before creating or joining a room. Public matchmaking always uses the server. Voice chat has a separate switch.
+
+In a private match, look at the bottom left of the screen. **DIRECT** measures the round trip between the two browsers. **ROOM** measures the round trip to the Cloudflare server that runs the match. A friend nearby can have a much shorter route to you than the server does. If you see only **ROOM**, the server is carrying inputs while the direct connection starts or when the network blocks it.
+
+Each browser runs both fighters at 60 simulation steps per second. When you strike, the game can show the swing, contact and recoil as they happen. It sends the same button change to your friend and the server. The first copy to arrive is enough. A late block can change the outcome, so the browser replays the affected steps and smooths out position corrections. The server checks both players' inputs and decides damage and round results.
 
 **Find match** pairs you with the next person in the queue. If nobody else is waiting, you can cancel the search and try a Daily trial while you arrange a match with a friend.
 
