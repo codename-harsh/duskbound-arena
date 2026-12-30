@@ -24,9 +24,22 @@ If the last hit misses, try tapping once per impact. Holding the button also wor
 | Ascent | Clear four gates or take the endless route and see how long you can hold on. |
 | Daily trial | Fight the matchup chosen for that UTC day and improve your personal best. |
 | Local versus | Grab a second player and share one keyboard. Each side gets its own fighter and weapon choice. |
+| Online arena | Find a rival in the public queue or invite a friend to a private match. First to two rounds wins. |
 | Practice | Switch between a still target, high guard, low guard or a sparring partner who fights back. |
 
-The **GitHub Pages edition** saves scores and rival memory in the current browser. The separate server build has private rooms, matchmaking, rematches and a shared board. Those features have been tested locally and are not available at the public play link.
+## Play against a friend
+
+Open [Duskbound](https://codename-harsh.github.io/duskbound-arena/) on both devices and choose **Online arena**. Pick a nickname, fighter and weapon. One of you selects **Create private room**. Send the six-character code to your friend, who enters it under **Room code** and selects **Join**. You can request a rematch after the fight. Opening the pause menu leaves the other player free to keep fighting.
+
+Playing solo? **Find match** pairs you with the next person in the queue. If nobody else is waiting, try a Daily trial while you arrange a match with a friend.
+
+### How the global leaderboard works
+
+Finish a **Daily trial** while connected and look for **Verified** on the results screen. The server plays back your inputs, calculates the score and keeps your best run. Open **Leaderboard** to see the top 20 for **Today** or **All time**. The challenge changes at midnight UTC. Online duels are separate from these rankings.
+
+Use a public nickname. Scores belong to a randomly assigned browser profile ID. If you clear site data or switch browsers, the old score can still appear, but the game will treat you as a new player. Rival memory stays on your device.
+
+GitHub Pages serves the game. A Cloudflare Worker connects both players to one match simulation over WebSockets. A SQLite-backed Durable Object stores the verified scores. The free service has [usage limits](https://developers.cloudflare.com/durable-objects/platform/pricing/). If the arena is unavailable, solo play and same-keyboard duels still work.
 
 ## How the fight changed
 
